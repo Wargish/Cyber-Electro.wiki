@@ -1,3 +1,6 @@
+Como requisito se necesita tener la version de .Net Framework 8.0
+
+
 # PASO 1 : Instalar librerias nuget 
 `dotnet nuget add source https://api.nuget.org/v3/index.json -n nuget.org`
 * Ejecuta el comando en la terminal para instalar las librerias nuget
