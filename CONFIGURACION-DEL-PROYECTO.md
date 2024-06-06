@@ -1,4 +1,4 @@
-Como requisito se necesita tener la version de .Net Framework 8.0
+Como requisito se necesita tener la version de .Net SDK 8.0
 
 
 # PASO 1 : Instalar librerias nuget 
