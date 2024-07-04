@@ -4,6 +4,8 @@ Como requisito se necesita tener la version de .Net SDK 8.0
 # PASO 1 : Instalar librerias nuget 
 `dotnet nuget add source https://api.nuget.org/v3/index.json -n nuget.org`
 * Ejecuta el comando en la terminal para instalar las librerias nuget
+* Librería PDF
+npm install pdfkit
  
 # PASO 2 : Instalar Sweet Alert 
 `npm install sweetalert2`
