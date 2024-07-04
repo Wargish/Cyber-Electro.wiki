@@ -1,5 +1,6 @@
 Como requisito se necesita tener la version de .Net SDK 8.0
-
+# PASO Inicial : Clonar Repositorio
+`git clone https://github.com/Wargish/Cyber-Electro.git`
 
 # PASO 1 : Instalar librerias nuget y npm
 `dotnet nuget add source https://api.nuget.org/v3/index.json -n nuget.org`
